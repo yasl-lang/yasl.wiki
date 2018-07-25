@@ -2,4 +2,5 @@
 YASL is a small, dynamically typed scripting langauge I'm writing in my spare time.  Feel free to contribute, or follow any of the links below for more information.
 
 [[Types|Types]]
+
 [[Literals|Literals]]

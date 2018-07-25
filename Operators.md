@@ -34,7 +34,7 @@ YASL supports the following logical operators:
 * **&&** logical and
 * **!** logical negation
 
-All logical operators can be used with any value, treating all falsey values as false and all truthy values as true. Logical and and logical or short circuit, and return either the left or right operand depending on truthiness.
+All logical operators can be used with any value, treating all falsey values as false and all truthy values as true. Logical and and logical or short circuit, and return either the left or right operand depending on [[truthiness|Truthiness]].
 
 # Length Operator
 The length operator **#** is defined for _str_ (returning the length), _list_ (returning the length) and _table_ (returning the number of elements).

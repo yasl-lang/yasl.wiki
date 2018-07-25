@@ -3,3 +3,4 @@ YASL is a small, dynamically typed scripting langauge I'm writing in my spare ti
 
 * [[Types|Types]]
 * [[Operators|Operators]]
+* [[Operator Precedence Table|Operator Precedence Table]]

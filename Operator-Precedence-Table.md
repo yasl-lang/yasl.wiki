@@ -1,4 +1,4 @@
-YASL Operators have the following precedence (from tightest bound to loosest):
+YASL [[Operators|Operators]] have the following precedence (from tightest bound to loosest):
 
 | Precedence | Operators | Description | Associativity |
 |------------|-----------|-------------|---------------|

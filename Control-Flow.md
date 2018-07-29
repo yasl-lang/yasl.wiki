@@ -1,0 +1,2 @@
+# If Statements
+If statements take the following form: `"if" expr "{" { stmt } "}" { "elseif" expr "{" { stmt } "}" } [ "else" "{" { stmt } "}" ]`. The condition can be any valid expression. Whether the if statement is executed depends on the [[Truthiness|Truthiness]] of the expression.

@@ -5,3 +5,4 @@ YASL is a small, dynamically typed scripting langauge I'm writing in my spare ti
 * [[Operators|Operators]]
 * [[Operator Precedence Table|Operator Precedence Table]]
 * [[Truthiness|Truthiness]]
+* [[Control Flow|Control Flow]]

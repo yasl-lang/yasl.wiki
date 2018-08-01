@@ -11,7 +11,9 @@ YASL reserves the following keywords, which may not be used as identifiers:
 * for
 * if
 * in
+* inf
 * let
+* nan
 * print
 * return
 * true
@@ -51,8 +53,14 @@ Literal boolean `false`.
 # in
 `in` is used in `for` loops and comprehensions to separate the iteration variable from the list/table being iterated over.
 
+# inf
+Literal infinity.
+
 # let
 `let` is used in variable declarations.
+
+# nan
+Literal NaN.
 
 # print
 `print` is used in `print` statements.

@@ -1,4 +1,4 @@
-YASL supports a wide range of operators. A table listing them all, along with their precendence, can be found [[here|Operator Precedence Table]].
+YASL supports a wide range of operators. A table listing them all, along with their precendence, can be found [[here|Operator Precedence Table]]. Below is a more in-depth description of each operator.
 
 # Arithmetic Operators
  YASL supports the following arithmetic operators:

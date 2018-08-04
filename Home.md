@@ -4,6 +4,7 @@ YASL is a small, dynamically typed scripting langauge I'm writing in my spare ti
 # Contents
 * Basic Concepts
   * [[Values and Types|Values and Types]]
+  * [[Variables and Constants|Variables and Constants]]
 * Expressions
   * [[Operators|Operators]]
   * [[Operator Precedence Table|Operator Precedence Table]]
